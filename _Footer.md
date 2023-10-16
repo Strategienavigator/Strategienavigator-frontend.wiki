@@ -1,4 +1,4 @@
-### **[Zurück zur Startseite](https://github.com/ricom/toolbox-frontend/wiki/Startseite)**
+### **[Zurück zur Startseite](https://github.com/ricom/toolbox-frontend/wiki/home)**
 
 [Offizielle Webseite](https://strategie-navigator.jade-hs.de/); [Offizielles Trello-Board](https://trello.com/b/3LQKqFb4/strategienavigator)<br/>
 
