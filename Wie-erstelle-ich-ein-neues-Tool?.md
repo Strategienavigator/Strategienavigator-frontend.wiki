@@ -1,5 +1,5 @@
 ## Wie sieht ein Tool aus?
-Ein Tool repräsentiert ein Strategiewerkzeug welches sich im Strategienavigator befindet. Dies kann zum Beispiel eine Nutzwertanalyse, aber auch eine Person sein.
+Ein Tool repräsentiert ein Strategiewerkzeug welches sich im Strategienavigator befindet. Dies kann zum Beispiel eine Nutzwertanalyse, aber auch ein Persona sein. Analysen können folgendermaßen aussehen:
 
 | Nutzwertanalyse | Persona |
 | ------------- | ------------- |
@@ -128,7 +128,7 @@ Um einen Eintrag in der Datenbank hinzuzufügen muss das Workspace auf das [Stra
   </tr>
 </table>
 
-Der Seeder muss nun noch ausgeführt werden. Gehen Sie dazu mt der Kommandozeile in den Ordner `.../strategienavigator-backend` und führen Sie folgenden Befehl aus:
+Der Seeder muss nun noch ausgeführt werden. Manövrieren Sie dazu mit der Kommandozeile in den Ordner `.../strategienavigator-backend` und führen Sie folgenden Befehl aus:
 
 ```shell
 php artisan migrate:persistClients
