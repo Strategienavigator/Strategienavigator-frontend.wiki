@@ -277,9 +277,19 @@ new CardComponentExcelWorkSheet<MyCustomDescriptionValues>(
 ```
 So entsteht folgende Ausgabe:
 
-[Testanalyse.xlsx](https://github.com/ricom/toolbox-frontend/files/13037302/Testanalyse.xlsx)
-
-
+<table>
+<tr>
+<td>
+<img src="https://github.com/ricom/toolbox-frontend/assets/43421445/34d1ab7b-37ac-4498-8890-8ffcd6f6be64" height="250" width="auto" />
+</td>
+<td>
+<a href="https://github.com/ricom/toolbox-frontend/files/13037302/Testanalyse.xlsx">
+<img src="https://github.com/ricom/toolbox-frontend/assets/43421445/cdc5878d-d98d-49ad-9760-3d464ade435a" width="auto" height="65" /><br/>
+Testanalyse.xlsx
+</a>
+</td>
+<tr/>
+</table>
 
 **_Sämtlicher Beispielcode kann im Ordner `.../src/components/tools/test-analysis` gefunden werden!!!_**
 
