@@ -4,4 +4,4 @@
 
 [Mitarbeiter interne Dokumentation](https://moodle.jade-hs.de/moodle/course/view.php?id=521&section=4)
 
-[Frontend](https://github.com/ricom/toolbox-frontend); [Backend](https://github.com/ricom/toolbox-backend)
+[Frontend](../); [Backend](https://github.com/ricom/toolbox-backend)
