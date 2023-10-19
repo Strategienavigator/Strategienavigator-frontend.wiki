@@ -3,7 +3,7 @@ Ein Tool repräsentiert ein Strategiewerkzeug welches sich im Strategienavigator
 
 | Nutzwertanalyse | Persona |
 | ------------- | ------------- |
-|<img alt="Nutzwertanalyse.png" src="https://github.com/ricom/toolbox-frontend/assets/43421445/0db8a08d-9ffb-45b9-b377-1fc7f141d017" width="auto" height="200px">|<img alt="Persona.png" src="https://github.com/ricom/toolbox-frontend/assets/43421445/6f77c535-5430-413f-978e-a37cb73fcd91" width="auto" height="200px">|
+|<img alt="Nutzwertanalyse.png" src="https://github.com/ricom/toolbox-frontend/assets/43421445/0db8a08d-9ffb-45b9-b377-1fc7f141d017" width="auto" height="220px">|<img alt="Persona.png" src="https://github.com/ricom/toolbox-frontend/assets/43421445/6f77c535-5430-413f-978e-a37cb73fcd91" width="auto" height="220px">|
 
 Dabei besitzt ein Tool immer ein bestimmtes Layout. Beim `StepableTool`, sprich dem Tool wo es Schritte gibt, sind rechts die Schritte zu sehen. Dort können die nächsten Schritte freigeschaltet werden in dem man den aktuellen Schritt vervollständigt. Die meisten Funktionen, Darstellungen und Code-Schnipsel, die man zum Erstellen eines Tools benötigt, wurden bereits vorprogrammiert und stehen als API zur Verfügung. Die API ermöglicht es ebenso ein Tool zu erstellen, welches unabhängig von Schritten funktioniert.
 
