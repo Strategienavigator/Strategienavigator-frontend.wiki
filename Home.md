@@ -23,7 +23,7 @@ Hier findet sich sämtliche Code-Dokumentation zum Frontend des Strategienavigat
 
 **Probleme & Good To Know's:**
 
-- [PUT-Methode = nicht erlaubt?? -> wie mach Ich das dann? :link:](./GTK---Wie-mach-ich-eine-PUT‐Anfrage)
+- [PUT-Methode = nicht erlaubt?? -> wie mach Ich das dann? :link:](./GTK-‐-Wie-mach-ich-eine-PUT‐Anfrage)
 
 ***
 
