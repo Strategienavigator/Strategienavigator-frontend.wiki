@@ -3,7 +3,7 @@ Ein Tool repräsentiert ein Strategiewerkzeug welches sich im Strategienavigator
 
 | Nutzwertanalyse | Persona |
 | ------------- | ------------- |
-|<img alt="Nutzwertanalyse.png" src="https://github.com/ricom/toolbox-frontend/assets/43421445/0db8a08d-9ffb-45b9-b377-1fc7f141d017" width="auto" height="220px">|<img alt="Persona.png" src="https://github.com/ricom/toolbox-frontend/assets/43421445/6f77c535-5430-413f-978e-a37cb73fcd91" width="auto" height="220px">|
+|<img alt="Nutzwertanalyse.png" src="https://github.com/ricom/toolbox-frontend/assets/43421445/0db8a08d-9ffb-45b9-b377-1fc7f141d017" width="auto" height="230px">|<img alt="Persona.png" src="https://github.com/ricom/toolbox-frontend/assets/43421445/6f77c535-5430-413f-978e-a37cb73fcd91" width="auto" height="230px">|
 
 Dabei besitzt ein Tool immer ein bestimmtes Layout. Beim `StepableTool`, sprich dem Tool wo es Schritte gibt, sind rechts die Schritte zu sehen. Dort können die nächsten Schritte freigeschaltet werden in dem man den aktuellen Schritt vervollständigt. Die meisten Funktionen, Darstellungen und Code-Schnipsel, die man zum Erstellen eines Tools benötigt, wurden bereits vorprogrammiert und stehen als API zur Verfügung. Die API ermöglicht es ebenso ein Tool zu erstellen, welches unabhängig von Schritten funktioniert.
 
@@ -15,7 +15,7 @@ Das Extrafenster (ExtraWindow) wird unterhalt der Schritte rechts platziert. Die
 
 | SWOT-Analyse ExtraWindow| Persona ExtraWindow |
 | ------------- | ------------- |
-|<img alt="swot-extra-window.png" src="https://github.com/ricom/toolbox-frontend/assets/43421445/11702201-b884-4729-9850-fe90f150c8a5" width="auto" height="300px">|<img alt="Persona.png" src="https://github.com/ricom/toolbox-frontend/assets/43421445/ce2758b4-27c2-4214-830c-f3bf9c4fe6bd" width="auto" height="300px">|
+|<img alt="swot-extra-window.png" src="https://github.com/ricom/toolbox-frontend/assets/43421445/11702201-b884-4729-9850-fe90f150c8a5" width="auto" height="230px">|<img alt="Persona.png" src="https://github.com/ricom/toolbox-frontend/assets/43421445/ce2758b4-27c2-4214-830c-f3bf9c4fe6bd" width="auto" height="230px">|
 
 ## Tool anfertigen
 Tools werden in den Ordner `...\strategienavigator-frontend\src\components\tools` gelegt. Um nun ein Tool anzulegen kann das Node-Package [stratnavi-create-tool](https://github.com/nic-schi/stratnavi-create-tool) genutzt werden. Alternativ kann aber auch das Tool `template-analysis` kopiert und genutzt werden.
