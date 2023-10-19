@@ -2,12 +2,23 @@
 
 **Dokumentation:**
 
-- [Wie erstelle ich ein neues Tool?](./Wie-erstelle-ich-ein-neues-Tool%3F)
-- [Wie verwalte ich Ressourcen? (Bilder, Dateien, usw.)](./Wie-Verwaltete-ich-Ressourcen%3F)
+- [Wie erstelle ich ein neues Tool? :link:](./Wie-erstelle-ich-ein-neues-Tool%3F)
+- [Wie verwalte ich Ressourcen? (Bilder, Dateien, usw.) :link:](./Wie-Verwaltete-ich-Ressourcen%3F)
+
 
 **Toolwerkzeuge:**
 
-- [CardComponent - Liste aus Feldern bestehend aus Name und Beschreibung](./Toolwerkzeug:-CardComponent)
+- [CardComponent - Liste aus Feldern bestehend aus Name und Beschreibung :link:](./Toolwerkzeug:-CardComponent)
+
+
+**Vorgaben & Code Of Conduct:**
+
+- [Passwortvorgaben - Wie müssen sich die Passwörter gestalten? :link:](./Vorgabe:-Passwörter)
+
+
+**Probleme & Good To Know's:**
+
+- [PUT-Methode = nicht erlaubt?? -> wie mach Ich das dann? :link:](./GTK:-Wie-mach-ich-eine-PUT‐Anfrage%3F)
 
 ***
 
