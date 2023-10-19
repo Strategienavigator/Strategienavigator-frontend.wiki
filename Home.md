@@ -1,4 +1,6 @@
-**Willkommen bei der offiziellen Codedokumentation des Strategienavigators!**
+## Willkommen bei der offiziellen Codedokumentation des Strategienavigators!
+
+Hier findet sich sämtliche Code-Dokumentation zum Frontend des Strategienavigators. 
 
 **Dokumentation:**
 
@@ -9,6 +11,9 @@
 **Toolwerkzeuge:**
 
 - [CardComponent - Liste aus Feldern bestehend aus Name und Beschreibung :link:](./Toolwerkzeug:-CardComponent)
+
+
+***
 
 
 **Vorgaben & Code Of Conduct:**
@@ -32,4 +37,3 @@
 <a href="../tree/0ede82c91fed515517d1ad0593ed7c2d81dcd03e/src/components/tools/template-analysis"><code>.../src/components/tools/template-analysis</code></a></i></td>
  </tr>
 </table>
-
