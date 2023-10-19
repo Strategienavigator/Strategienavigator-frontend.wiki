@@ -18,7 +18,7 @@ Hier findet sich sämtliche Code-Dokumentation zum Frontend des Strategienavigat
 
 **Vorgaben & Code Of Conduct:**
 
-- [Passwortvorgaben - Wie müssen sich die Passwörter gestalten? :link:](./Vorgabe:-Passwörter)
+- [Passwortvorgaben - Wie müssen sich die Passwörter gestalten? :link:](./Vorgabe---Passwörter)
 
 
 **Probleme & Good To Know's:**
