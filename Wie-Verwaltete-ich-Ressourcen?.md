@@ -4,19 +4,19 @@ Auf den ResourceManager kann in allen Steps zugegriffen werden und er ermöglich
 
 ![grafik](https://github.com/ricom/toolbox-frontend/assets/43421445/7ffa14db-b720-479d-ad35-d320f68019b0)
 
-**Ressourcen**<br />
+**`Ressourcen`**<br />
 Eine Hashmap, bestehend aus einem `String, {file: File, url: string}`-Paar. Die Blobs werden hier abgelegt und können durch den Namen identifiziert werden.
 
-**onChanged**<br />
+**`onChanged`**<br />
 Kann mit dem Namen und File aufgerufen werden. Die Methode wird dann den Eintrag in der Hashmap auf die angegebenen Werte setzen. Außerdem wird das URL-Objekt mit `URL.createObjectURL(...)` erstellt.
 
-**hasResource**<br />
+**`hasResource`**<br />
 Prüft, ob der Eintrag bereits in der Ressourcen-Hashmap existiert. Äquivalent zu `Map.has(...)`
 
-**getData**<br />
+**`getData`**<br />
 Gibt den Blob des Eintrags zurück.
 
-**getBlobURL**<br />
+**`getBlobURL`**<br />
 Gibt die Blob-URL des Eintrags zurück, der mit `URL.createObjectURL(...)` erstellt wurde. 
 
 ## Wie kann ich auf den resourceManager zugreifen?
