@@ -275,7 +275,7 @@ new CardComponentExcelWorkSheet<MyCustomDescriptionValues>(
     }
 ).getExcelSheet();
 ```
-So entsteht folgende Ausgabe:
+So entsteht, nach Angabe von Vier zufälligen Einträgen im CardComponent, folgende Ausgabe:
 
 <table>
 <tr>
