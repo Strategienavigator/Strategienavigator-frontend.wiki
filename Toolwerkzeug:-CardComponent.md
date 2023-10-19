@@ -184,9 +184,9 @@ if (isCardComponentTooLong(cards)) {
 </table>
 
 ### CustomDescription
-Um eine CustomDescription hinzuzufügen sollte erst einmal ein Interface geschrieben werden, welches die Werte der CustomDescription repräsentiert. Wir gehen hier mal ein Beispiel durch, um dies zu veranschaulichen. In diesem Beispiel gehen wir davon aus wir möchten unter unserem Item eine Bewertungsskala haben. Dies soll von einem HTML input field mit dem Typ "range" repräsentiert werden.
+Um eine CustomDescription hinzuzufügen sollte erst einmal ein Interface geschrieben werden, welches die Werte der CustomDescription repräsentiert. Wir gehen hier mal ein Beispiel durch, um dies zu veranschaulichen. In diesem Beispiel gehen wir davon aus: Wir möchten unter unserem Item eine Bewertungsskala haben. Dies soll von einem HTML input field mit dem Typ "range" repräsentiert werden.
 
-Beginnen tut man nun indem man erst einmal eine neue Klasse schreibt. Bei dieser würde es sich anbieten, diese in einer angepassten Ordnerstruktur zu platzieren. Wir erstellen also die Klasse mit dem Namen `MyCustomDescription` und ein Interface `MyCustomDescriptionValues`.
+Beginnen tut man nun indem man erst einmal eine neue Klasse schreibt. Bei dieser würde es sich anbieten, diese in einer passenden Ordnerstruktur zu platzieren. Wir erstellen also eine Klasse mit dem Namen `MyCustomDescription` und ein Interface `MyCustomDescriptionValues`.
 
 In dem Interface wird die Bewertung als Integer repräsentiert.
 
