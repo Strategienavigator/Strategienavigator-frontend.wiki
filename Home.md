@@ -7,4 +7,4 @@
 
 **Toolwerkzeuge:**
 
-- [CardComponent - Liste aus Feldern bestehend aus Name und Beschreibung](./)
+- [CardComponent - Liste aus Feldern bestehend aus Name und Beschreibung](./Toolwerkzeug:-CardComponent)
