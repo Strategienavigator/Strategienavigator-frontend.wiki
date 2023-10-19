@@ -254,7 +254,7 @@ Ist dies nun alles implementiert worden, dann sollte ein weiteres Fenster unter 
  
 <img src="https://github.com/ricom/toolbox-frontend/assets/43421445/759168c6-c4a0-47a2-b98c-955a6b3570c8" alt="Animation" width="auto" height="300" />
 
-Die Validierung einer CustomDescription kann ganz wie üblich in der validateData-Methode durchgeführt werden. Zugriff auf die Daten sind dann abgelegt im CardComponent unter dem Eintrag `extra`.
+Die Validierung einer CustomDescription kann ganz wie üblich in der validateData-Methode durchgeführt werden. Die Daten können in den CardComponentValues unter dem Eintrag `extra` aufgerufen werden.
 
 ### Excel-Export
 Das CardComponent kann auch in Excel exportiert werden. Dazu wurde bereits die Klasse `CardComponentExcelWorkSheet` angefertigt. Diese Klasse hilft dabei das Excel-Worksheet zu erstellen. Im Bezug zum oben genannten Beispiel, kann folgender Code im ExcelExporter gebaut werden:
