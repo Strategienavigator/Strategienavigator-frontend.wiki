@@ -4,6 +4,8 @@ Im großen und ganzen ermöglicht es das CardComponent eine Liste aus verschiede
 
 <img src="https://github.com/ricom/toolbox-frontend/assets/43421445/f7808b71-1ed5-4924-98cb-57ae88cf08de" alt="Animation" width="auto" height="350" />
 
+Das CardComponent ermöglicht es einem einfach Begrifflichkeiten zu sammeln und zu verwalten. Dabei kann es sich unteranderem um Untersuchungsobjekte, Bewertugnskriterien, etc. handeln.
+
 ### Steuermöglichkeiten (Props)
 ![grafik](https://github.com/ricom/toolbox-frontend/assets/43421445/69c18046-8572-4823-8cb8-d920d5e33ab8)
 
@@ -252,10 +254,34 @@ Ist dies nun alles implementiert worden, dann sollte ein weiteres Fenster unter 
  
 <img src="https://github.com/ricom/toolbox-frontend/assets/43421445/759168c6-c4a0-47a2-b98c-955a6b3570c8" alt="Animation" width="auto" height="300" />
 
+Die Validierung einer CustomDescription kann ganz wie üblich in der validateData-Methode durchgeführt werden. Zugriff auf die Daten sind dann abgelegt im CardComponent unter dem Eintrag `extra`.
 
 #### Excel-Export
+Das CardComponent kann auch in Excel exportiert werden. Dazu wurde bereits die Klasse `CardComponentExcelWorkSheet` angefertigt. Diese Klasse hilft dabei das Excel-Worksheet zu erstellen. Im Bezug zum oben genannten Beispiel, kann folgender Code im ExcelExporter gebaut werden:
+
+```javascript
+new CardComponentExcelWorkSheet<MyCustomDescriptionValues>(
+    values.cards,
+    "Eintrag",
+    (extras) => {
+        return [
+            {
+                object: {
+                    v: extras.rating, t: "n"
+                },
+                header: "Bewertung"
+            }
+        ];
+    }
+).getExcelSheet();
+```
+So entsteht folgende Ausgabe:
+
+[Testanalyse.xlsx](https://github.com/ricom/toolbox-frontend/files/13037302/Testanalyse.xlsx)
 
 
+
+**_Sämtlicher Beispielcode kann im Ordner `.../src/components/tools/test-analysis` gefunden werden!!!_**
 
 
 
