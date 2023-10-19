@@ -4,13 +4,13 @@ Hier findet sich sämtliche Code-Dokumentation zum Frontend des Strategienavigat
 
 **Dokumentation:**
 
-- [Wie erstelle ich ein neues Tool? :link:](./Wie-erstelle-ich-ein-neues-Tool%3F)
-- [Wie verwalte ich Ressourcen? (Bilder, Dateien, usw.) :link:](./Wie-Verwaltete-ich-Ressourcen%3F)
+- [Wie erstelle ich ein neues Tool? :link:](./Wie-erstelle-ich-ein-neues-Tool)
+- [Wie verwalte ich Ressourcen? (Bilder, Dateien, usw.) :link:](./Wie-Verwaltete-ich-Ressourcen)
 
 
 **Toolwerkzeuge:**
 
-- [CardComponent - Liste aus Feldern bestehend aus Name und Beschreibung :link:](./Toolwerkzeug:-CardComponent)
+- [CardComponent - Liste aus Feldern bestehend aus Name und Beschreibung :link:](./Toolwerkzeug-‐-CardComponent)
 
 
 ***
@@ -23,7 +23,7 @@ Hier findet sich sämtliche Code-Dokumentation zum Frontend des Strategienavigat
 
 **Probleme & Good To Know's:**
 
-- [PUT-Methode = nicht erlaubt?? -> wie mach Ich das dann? :link:](./GTK:-Wie-mach-ich-eine-PUT‐Anfrage%3F)
+- [PUT-Methode = nicht erlaubt?? -> wie mach Ich das dann? :link:](./GTK---Wie-mach-ich-eine-PUT‐Anfrage)
 
 ***
 
