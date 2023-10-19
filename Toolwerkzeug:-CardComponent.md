@@ -1,4 +1,4 @@
-### Wie sieht ein CardComponent aus und was nützt es mir?
+## Wie sieht ein CardComponent aus und was nützt es mir?
 
 Im großen und ganzen ermöglicht es das CardComponent eine Liste aus verschiedenen Items zu erstellen. Dabei besitzt es verschiedene Steuermöglichkeiten (Props), die es ermöglichen es nach Wunsch anzupassen ([siehe Props](#steuermöglichkeiten-props)). Bei jedem Item im CardComponent ist standardmäßig ein Name (input text) und eine Beschreibung (textfield) anzugeben. Möchte man noch ein Feld, oder eine Eingabe unterhalb eines Items hinzufügen, kann auf das Prop "customDescription" zurückgegriffen werden ([Siehe weiter unten](#customdescription)). Der Standardzustand des CardComponents fällt je nach Angabe des Props "min" anders aus. Ist der Min-Wert auf beispielsweise Zwei gestellt, dann werden Zwei Items bereits hinzugefügt und man kann auch nur über oder gleich Zwei Items haben. Ein Klick auf den unteren Knopf "+" ermöglicht es, ein weiteres Item hinzuzufügen. Dies geht allerdings nur, bis die Anzahl der Items den Max-Wert aus den Props erreicht hat. Ein Standardmäßiges CardComponent sähe wie folgt aus:
 
@@ -6,7 +6,7 @@ Im großen und ganzen ermöglicht es das CardComponent eine Liste aus verschiede
 
 Das CardComponent ermöglicht es einem einfach Begrifflichkeiten zu sammeln und zu verwalten. Dabei kann es sich unteranderem um Untersuchungsobjekte, Bewertugnskriterien, etc. handeln.
 
-### Steuermöglichkeiten (Props)
+## Steuermöglichkeiten (Props)
 ![grafik](https://github.com/ricom/toolbox-frontend/assets/43421445/69c18046-8572-4823-8cb8-d920d5e33ab8)
 
 **Hinweis:** Alle props mit einem ? hinter deren key sind optional.
@@ -82,7 +82,7 @@ Angabe ist hier entweder ein Funktionales React-Component oder ein Klassenbasier
 **`customDescValuesFactory`**<br />
 Gibt den Standardwert einer CustomDescription zurück. Die Werte einer CustomDescription werden im CardComponentField-Objekt unter dem key "extra" platziert. Diese Factory soll den Initialzustand der CustomDescription erstellen.
 
-### Wie binde Ich ein CardComponent im Tool ein?
+## Wie binde Ich ein CardComponent im Tool ein?
 Ein CardComponent kann ganz normal wie jedes andere React-Component im JSX eingebunden werden. Ein guter Platz hierfür wäre die build-Methode innerhalb eines Toolschrittes. Das CardComponent besitzt props, welche obligatorisch sind. Letzendlich sollte also mindestends folgendes CardComponent entstehen:
 
 ```javascript
@@ -98,7 +98,7 @@ Ein CardComponent kann ganz normal wie jedes andere React-Component im JSX einge
 />
 ```
 
-#### Werte in der Datenstruktur darstellen
+### Werte in der Datenstruktur darstellen
 Die Werte des CardComponents werden in der Datenstruktur des Toolschrittes eingebunden und verwaltet. Dazu muss in den StepValues ein Eintrag mit dem Interface `CardComponentFields` eingebunden werden. Wie in folgendem Beispiel:
 
 ```javascript
@@ -125,7 +125,7 @@ fillFromPreviousValues(data: Draft<TestAnalysisValues>): void {
 }
 ```
 
-#### Änderungen erfassen
+### Änderungen erfassen
 
 Um die Änderungen in der Eingabemaske auch live darstellen zu können, wird die OnChange-Methode benutzt. Hier kann auf dem SaveController zurückgegriffen werden. So kann man den Speicherstand und das CardComponent synchronisieren. Dies kann, je nach eigener Datenstruktur, folgendermaßen aussehen:
 
@@ -139,7 +139,7 @@ onChanged={(cards) => {
 }}
 ```
 
-#### Validierung
+### Validierung
 Die Validierung muss in der Hauptklasse eines Toolschrittes erfolgen (Nicht die ...Component.tsx Datei). Dort kann die Validierung in der Methode `validateData(...)` platziert und auf Zwei Funktionen zurückgegriffen werden. Die beiden Funktionen heißen `isCardComponentFilled(...)` und `isCardComponentTooLong(...)`.
 
 
@@ -183,7 +183,7 @@ if (isCardComponentTooLong(cards)) {
 </tr>
 </table>
 
-#### CustomDescription
+### CustomDescription
 Um eine CustomDescription hinzuzufügen sollte erst einmal ein Interface geschrieben werden, welches die Werte der CustomDescription repräsentiert. Wir gehen hier mal ein Beispiel durch, um dies zu veranschaulichen. In diesem Beispiel gehen wir davon aus wir möchten unter unserem Item eine Bewertungsskala haben. Dies soll von einem HTML input field mit dem Typ "range" repräsentiert werden.
 
 Beginnen tut man nun indem man erst einmal eine neue Klasse schreibt. Bei dieser würde es sich anbieten, diese in einer angepassten Ordnerstruktur zu platzieren. Wir erstellen also die Klasse mit dem Namen `MyCustomDescription` und ein Interface `MyCustomDescriptionValues`.
@@ -256,7 +256,7 @@ Ist dies nun alles implementiert worden, dann sollte ein weiteres Fenster unter 
 
 Die Validierung einer CustomDescription kann ganz wie üblich in der validateData-Methode durchgeführt werden. Zugriff auf die Daten sind dann abgelegt im CardComponent unter dem Eintrag `extra`.
 
-#### Excel-Export
+### Excel-Export
 Das CardComponent kann auch in Excel exportiert werden. Dazu wurde bereits die Klasse `CardComponentExcelWorkSheet` angefertigt. Diese Klasse hilft dabei das Excel-Worksheet zu erstellen. Im Bezug zum oben genannten Beispiel, kann folgender Code im ExcelExporter gebaut werden:
 
 ```javascript
