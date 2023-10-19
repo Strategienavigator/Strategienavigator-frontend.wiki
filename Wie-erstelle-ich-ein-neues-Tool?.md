@@ -15,7 +15,7 @@ Das Extrafenster (ExtraWindow) wird unterhalt der Schritte rechts platziert. Die
 
 | SWOT-Analyse ExtraWindow| Persona ExtraWindow |
 | ------------- | ------------- |
-|<img alt="swot-extra-window.png" src="https://github.com/ricom/toolbox-frontend/assets/43421445/11702201-b884-4729-9850-fe90f150c8a5" width="auto" height="200px">|<img alt="Persona.png" src="https://github.com/ricom/toolbox-frontend/assets/43421445/ce2758b4-27c2-4214-830c-f3bf9c4fe6bd" width="auto" height="200px">|
+|<img alt="swot-extra-window.png" src="https://github.com/ricom/toolbox-frontend/assets/43421445/11702201-b884-4729-9850-fe90f150c8a5" width="auto" height="210px">|<img alt="Persona.png" src="https://github.com/ricom/toolbox-frontend/assets/43421445/ce2758b4-27c2-4214-830c-f3bf9c4fe6bd" width="auto" height="210px">|
 
 ## Tool anfertigen
 Tools werden in den Ordner `...\strategienavigator-frontend\src\components\tools` gelegt. Um nun ein Tool anzulegen kann das Node-Package [stratnavi-create-tool](https://github.com/nic-schi/stratnavi-create-tool) genutzt werden. Alternativ kann aber auch das Tool `template-analysis` kopiert und genutzt werden.
