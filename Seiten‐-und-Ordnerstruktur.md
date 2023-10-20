@@ -1,5 +1,15 @@
 ## Seitenstruktur
 ```mermaid
+%%{
+  init: {
+    "theme": "neutral",
+    "fontFamily": "monospace",
+    "flowchart": {
+      "htmlLabels": true,
+      "curve": "linear"
+    }
+  }
+}%%
 flowchart LR
   /["Startseite\n<i>/</i>"]
   /2["Startseite\n<i>/</i>"]
