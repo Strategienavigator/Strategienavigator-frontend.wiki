@@ -4,6 +4,7 @@ Hier findet sich sämtliche Code-Dokumentation zum Frontend des Strategienavigat
 
 **Dokumentation:**
 
+- [Seiten- und Ordnerstruktur :link:](./)
 - [Wie erstelle ich ein neues Tool? :link:](./Wie-erstelle-ich-ein-neues-Tool)
 - [Wie verwalte ich Ressourcen? (Bilder, Dateien, usw.) :link:](./Wie-Verwaltete-ich-Ressourcen)
 
