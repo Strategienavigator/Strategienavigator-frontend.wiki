@@ -1,4 +1,8 @@
 ## Seitenstruktur
+
+Die meisten Funktionen wurden mit Hilfe von [Modalen](https://getbootstrap.com/docs/4.0/components/modal/) in der Webseite implementiert.<br/>
+Das bedeutet, dass keine neuen URLs benötigt werden um auf eine neue Website zu verweisen. Ansonsten sind folgende URl's vorhanden:
+
 ```mermaid
 %%{
   init: {
