@@ -1,4 +1,80 @@
 ## Seitenstruktur
+```mermaid
+flowchart LR
+  /["Startseite\n<i>/</i>"]
+  /2["Startseite\n<i>/</i>"]
 
+ subgraph auth ["Authentifiziert"]
+  direction LR
+  settings["Einstellungen\n<i>/settings</i>"]
+  logout["Abmelden\n<i>/logout</i>"]
+  profil["Mein Profil\n<i>/my-profile</i>"]
+
+  subgraph tools ["Analysen (Tools)"]
+   thome["ToolHome\n<i>/&lt;toollink&gt;</i>"]
+   anew["Neue Analyse\n<i>/&lt;toollink&gt;/new</i>"]
+   save["Speicherstand\n<i>/&lt;toollink&gt;/&lt;ID&gt;</i>"]
+
+   thome-->anew
+   anew-->save
+   thome-->save
+  end
+
+  email2[["Email"]]
+
+  subgraph invites ["Einladungen zum Speicherstand annehmen"]
+   invID["Einladung mit ID\n<i>/invite/&lt;sharedSaveID&gt;</i>"]
+   invToken["Einladung mit Token\n<i>/invite/&lt;token&gt;</i>"]
+  end
+
+  email2-->|Einladungslink|invID & invToken
+ end
+
+ subgraph pages ["Statische Seiten"]
+   direction LR
+   about["Über uns\n<i>/about-us</i>"]
+   impressum["Impressum\n<i>/legal-notice</i>"]
+   data["Datenschutz\n<i>/data-privacy</i>"]
+  end
+
+ subgraph noAuth ["Nicht Authentifiziert"]
+  register["Registrieren\n<i>/register</i>"]
+  login["Anmelden\n<i>/about-us</i>"]
+    
+  email[["Email"]]
+  emailV["E-Mail verifizieren\n<i>/verify-email/&lt;token&gt;</i>"]
+
+  subgraph password ["Passwort zurücksetzen"]
+   resetPW["Passwort zurücksetzen\n<i>/reset-password</i>"]
+   resetPWToken["Passwort zurücksetzen\nbestätigen\n<i>/reset-password</i>"]
+  end
+
+
+  email-->|Link|resetPWToken
+  email-->|Link|emailV
+  login-->resetPW
+ end
+ 
+ subgraph errors ["Errorpages"]
+  ex[[Exception]]
+  error["Errorpage\n<i>/error/&lt;code&gt;</i>"]  
+  ex-->|catch|error  
+ end
+
+
+  /-->register
+  /-->login
+  /~~~email
+  /-->about
+  /-->impressum
+  /-->data
+
+  /2-->logout
+  /2-->profil
+  /2-->settings
+  /2-->thome
+  /2~~~email2
+  /2~~~ex
+```
 
 ## Ordnerstruktur
