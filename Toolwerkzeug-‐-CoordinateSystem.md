@@ -1,5 +1,5 @@
 ## CoordinateSystem - Überblick
-Mit hilfe der Klasse CoordinateSystem kann man Punkte auf einem Koordinatensystem darstellen. Dieses Component ist durch sämtliche Steuermöglichkeiten (Props) beliebig anpassbar. Es lässt sich so mit Leichtigkeit eine BCG-Matrix erstellen oder man kann so Untersuchungsobjekte anhand von Schlüsselwerten auf einen Blick vergleichen und bewerten. Ein typisches CoordinateSystem könnte wie folgt aussehen:
+Mit Hilfe der Klasse CoordinateSystem kann man Punkte auf einem Koordinatensystem darstellen. Dieses Component ist durch sämtliche Steuermöglichkeiten (Props) beliebig anpassbar. Es lässt sich so mit Leichtigkeit eine BCG-Matrix erstellen oder man kann so Untersuchungsobjekte anhand von Schlüsselwerten auf einen Blick vergleichen und bewerten. Ein typisches CoordinateSystem könnte wie folgt aussehen:
 
 <img src="https://github.com/ricom/toolbox-frontend/assets/43421445/30650483-01fe-45da-aba3-21a607eb522f" height="550" width="auto" />
 
@@ -13,7 +13,7 @@ Bestimmt die maximale Breite des Koordinatensystems auf dem Bildschirm. Das Koor
 Gibt die Dicke der Achsenstriche an.
 
 **`gridDisplay`**:<br />
-Gibt an wie das Gitter im Hintergrund des Koordinatensystems gerendert werden soll. Standardmäßig ist dies ein ganz normales Gitter welches sich an den einzelnen Koordinatenpunkten orientiert.
+Gibt an wie das Gitter im Hintergrund des Koordinatensystems gerendert werden soll. Standardmäßig ist dies ein ganz normales Gitter welches sich an den einzelnen Achsenpunkten orientiert.
 
 Folgende Angaben erzeugen folgende Resultate:
 
@@ -202,7 +202,7 @@ new Point(5, 10, "Testpunkt", 1, "rgb(0, 255, 0)");
 ```
 
 **`widthRange`**:<br />
-Angabe erfolgt mit für die X-Achse mit Start und End-Werten. Kann als Verhältnis gesehen werden.
+Angabe erfolgt für die X-Achse mit Start und End-Werten. Kann als Verhältnis gesehen werden.
 So sorgt die Angabe `Start -10` und `End 10` dafür, dass die Y-Achse in der Mitte ist.
 
 **`heightRange`**:<br />
