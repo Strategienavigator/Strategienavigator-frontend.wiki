@@ -104,7 +104,7 @@ Grob betrachtet ist folgende Ordnerstruktur vorhanden:
 ├───node_modules                      <-- NPM-Packages
 ├───public                            <-- index.html und favicons
 ├───screenshots                       <-- Sämtliche Screenshots für Doku usw.
-└───src                               <-- Sämtliche Sourcecode
+└───src                               <-- Sämtlicher Sourcecode
     ├───components                       <-- Enthält sämtliche Seitenfunktionalität
     │   ├───platform                     <-- Hier werden alle Statischen Seiten und HTML-Bausteine abgelegt
     │   └───tools                        <-- Hier werden alle Tools abgelegt
