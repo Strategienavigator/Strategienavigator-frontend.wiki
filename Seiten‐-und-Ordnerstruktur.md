@@ -93,3 +93,39 @@ flowchart LR
 ```
 
 ## Ordnerstruktur
+Im Strategienavigator wurde eine ordentliche und sinnvolle Ordnerstruktur implementiert. So lassen sich CSS-Dateien, JSX-Dateien und Dateien, welche sich logisch abgrenzen, leicht wiederfinden.
+
+Grob betrachtet ist folgende Ordnerstruktur vorhanden:
+
+```shell
+.../strategienavigator-frontend/
+├───cypress                           <-- Hier werden die Cypress-Tests abgelegt
+├───docs                              <-- TypeDoc-Dokumentation
+├───node_modules                      <-- NPM-Packages
+├───public                            <-- index.html und favicons
+├───screenshots                       <-- Sämtliche Screenshots für Doku usw.
+└───src
+    ├───components                       <-- Enthält sämtliche Seitenfunktionalität
+    │   ├───platform                     <-- Hier werden alle Statischen Seiten und HTML-Bausteine abgelegt
+    │   └───tools                        <-- Hier werden alle Tools abgelegt
+    │       ├───template-analysis           <-- Analyse als Vorlage (Kann kopiert werden)
+    │       └───test-analysis               <-- Beispielanalyse
+    │           ├───export                     <-- Enthält die Export-Funktionen für das Tool
+    │           ├───extraWindow                <-- Enthält die Funktionen für das ExtraWindow
+    │           ├───import                     <-- Enthält die Import-Funktionen für das Tool
+    │           └───steps                      <-- Hier werden alle Toolschritte abgelegt
+    ├───general-components               <-- Enthält sämtliche API Funktionalität, welche für die gesamte Seite genutzt werden
+    │   ├───API                             <-- Alle API-Calls fürs Backend
+    │   └───Tool                            <-- Sämtliche Toolfunktionalität
+    |   Datastructures.tsx               <-- Sämtliche Datenstrukturen die für die Backend-Calls benutzt werden
+    |   Permissions.ts                   <-- Berechtigungen für die Kollaborationsfunktionalität
+    └───scss                             <-- Alle SCSS-Dateien fürs Styling
+    index.tsx                            <-- Startpunkt des Skriptes (Routing)
+    themes.scss                          <-- SCSS-Themes (Darkmode & Lightmode)
+.env                                  <-- Environment-Variablen
+cypress.config.ts                     <-- Cypress-Konfiguration
+package.json                          <-- NPM-Packages Konfiguration
+tsconfig.json                         <-- Typescript Konfiguration
+typedoc.json                          <-- TypeDoc Konfiguration
+```
+
