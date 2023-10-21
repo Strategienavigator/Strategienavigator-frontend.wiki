@@ -2,7 +2,7 @@
 
 Die meisten Funktionen wurden mit Hilfe von [Modalen](https://getbootstrap.com/docs/4.0/components/modal/) in der Webseite implementiert. Das bedeutet, dass keine neuen URLs benötigt werden um auf eine neue Website zu verweisen. Dies ist z.B. beim Importieren und Exportieren eines Tools gemacht worden.
 
-Ansonsten sind folgende URl's vorhanden:
+Ansonsten sind folgende URL's vorhanden:
 
 ```mermaid
 %%{
