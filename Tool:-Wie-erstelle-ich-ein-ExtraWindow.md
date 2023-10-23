@@ -44,7 +44,9 @@ class TestSubsteps implements StepDefinition<TestAnalysisValues>, StepDataHandle
 ...
 ```
 
-Fertig! Dass ExtraWindow sollte nun im gewünschten Schritt angezeigt werden.
+**Fertig!** 
+
+Dass ExtraWindow sollte nun im gewünschten Schritt angezeigt werden.
 
 ***
 
