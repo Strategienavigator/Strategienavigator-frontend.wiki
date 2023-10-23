@@ -47,4 +47,8 @@ Beispiel:<br />
 ![grafik](https://github.com/ricom/toolbox-frontend/assets/43421445/aaed27a9-71ae-43c6-9a2e-882d6ad1f06c)
 
 
+***
+
+**_Sämtlicher Beispielcode kann im Ordner [`.../src/components/tools/test-analysis`](../tree/dev/src/components/tools/test-analysis) gefunden werden!!!_**
+
 
