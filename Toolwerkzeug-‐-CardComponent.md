@@ -294,6 +294,3 @@ Testanalyse.xlsx
 ***
 
 **_Sämtlicher Beispielcode kann im Ordner [`.../src/components/tools/test-analysis`](../tree/dev/src/components/tools/test-analysis) gefunden werden!!!_**
-
-
-
