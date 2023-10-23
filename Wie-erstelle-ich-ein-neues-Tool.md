@@ -139,3 +139,7 @@ php artisan migrate:persistClients
 ```
 
 Nun haben Sie erfolgreich ein neues Tool erstellt.
+
+***
+
+**_Sämtlicher Beispielcode kann im Ordner [`.../src/components/tools/test-analysis`](../tree/dev/src/components/tools/test-analysis) gefunden werden!!!_**
