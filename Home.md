@@ -6,6 +6,8 @@ Hier findet sich sämtliche Code-Dokumentation zum Frontend des Strategienavigat
 
 - [Seiten- und Ordnerstruktur :link:](./Seiten‐-und-Ordnerstruktur)
 - [Wie erstelle ich ein neues Tool? :link:](./Wie-erstelle-ich-ein-neues-Tool)
+    - [Wie erstelle ich ein ExtraWindow? :link:](./Tool:-Wie-erstelle-ich-ein-ExtraWindow)
+    - [Wie erstelle ich Unterschritte? :link:](./Tool:-Wie-erstelle-ich-Unterschritte)
 - [Wie verwalte ich Ressourcen? (Bilder, Dateien, usw.) :link:](./Wie-Verwaltete-ich-Ressourcen)
 
 
