@@ -6,4 +6,4 @@
 
 [Quellcodedokumentation](https://ricom.github.io/Strategienavigator-frontend/)
 
-[Frontend](../); [Backend](https://github.com/ricom/strategienavigator-backend)
+[Frontend](../); [Backend](https://github.com/Strategienavigator/Strategienavigator-backend)
