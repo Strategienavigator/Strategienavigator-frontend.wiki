@@ -48,14 +48,17 @@ Haben Sie den Befehl nun ausgeführt, folgen Sie bitte den genannten Anweisungen
 ### Route hinzufügen
 Nachdem die Tooldateien erstellt worden sind, muss noch das Routing hinzugefügt werden. Wird dies nicht gemacht, ist es nicht möglich per URL auf das neue Tool zu kommen.
 
-Dazu muss im `src`-Ordner die Datei `index.tsx` geöffnet werden. Ab Zeile 74 (Stand 10.2023) werden die Toolrouten aufgelistet. Dort muss dann folgende Route hinzugefügt werden:
-```typescript jsx
-<Route loginAnonymous={false} loggedIn={true} path={"<url-pfad mit Slash>"} component={<Klassenname des Tools>}/>
-```
+Dazu muss im `src`-Ordner die Datei `general-components/App.tsx` geöffnet werden. Direkt nach den Imports muss in das `TOOLS` array, eine Instanz des neuen Tools hinzugefügt werden.
 
-Beispiel:
-```typescript jsx
-<Route loginAnonymous={false} loggedIn={true} path={"/test-analysis"} component={TestAnalysis}/>
+```typescript
+const TOOLS: Array<ToolData<any>> = [
+    new PairwiseComparison(),
+    new SWOTAnalysis(),
+    new PersonaAnalysis(),
+    new PortfolioAnalysis(),
+    new UtilityAnalysis(),
+    new <Dein Tool>()
+];
 ```
 
 ### Eintrag auf der Startseite
